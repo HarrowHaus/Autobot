@@ -473,16 +473,16 @@
       "weight": 3.25
     },
     "3d25f4ace70c409b33b577d1": {
-      "events": 34,
+      "events": 35,
       "first_seen": "2026-09-27T00:22:11Z",
       "id": "3d25f4ace70c409b33b577d1",
-      "last_event_id": "card-probe:agent:86330da5c05edce21d92449f:8cfd8fb59e02b361",
-      "last_seen": "2026-11-28T10:26:26Z",
+      "last_event_id": "card-probe:agent:86330da5c05edce21d92449f:637845641dd2023d",
+      "last_seen": "2026-11-29T08:46:50Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:86330da5c05edce21d92449f",
       "validated_events": 0,
-      "weight": 51.0
+      "weight": 52.5
     },
     "3eceaf5aae7c3489e7b568a6": {
       "events": 3,
@@ -1544,16 +1544,16 @@
       "weight": 1.5
     },
     "c77eca1544852c28a956a733": {
-      "events": 20,
+      "events": 21,
       "first_seen": "2026-09-27T00:17:19Z",
       "id": "c77eca1544852c28a956a733",
-      "last_event_id": "card-probe:agent:08530e2e8e4a6531785dbbfa:eb636e83fc660a51",
-      "last_seen": "2026-11-25T02:28:11Z",
+      "last_event_id": "card-probe:agent:08530e2e8e4a6531785dbbfa:056a83f97f093d38",
+      "last_seen": "2026-11-29T08:46:46Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:08530e2e8e4a6531785dbbfa",
       "validated_events": 0,
-      "weight": 30.0
+      "weight": 31.5
     },
     "cad0cc69079d949c48b347d9": {
       "events": 5,
@@ -1639,16 +1639,16 @@
       "weight": 24.0
     },
     "dd30442a011efd06ca430066": {
-      "events": 56,
+      "events": 57,
       "first_seen": "2026-09-27T00:17:18Z",
       "id": "dd30442a011efd06ca430066",
-      "last_event_id": "card-probe:agent:04067a150df5c136f371bb40:83bed7767de362e8",
-      "last_seen": "2026-11-28T10:26:23Z",
+      "last_event_id": "card-probe:agent:04067a150df5c136f371bb40:81de7b43ef2bbd58",
+      "last_seen": "2026-11-29T08:46:46Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:04067a150df5c136f371bb40",
       "validated_events": 0,
-      "weight": 84.0
+      "weight": 85.5
     },
     "ddd45856bbc3823375ba4fa7": {
       "events": 1,
@@ -1927,5 +1927,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:38:21Z"
+  "updated_at": "2026-11-29T08:46:53Z"
 }
