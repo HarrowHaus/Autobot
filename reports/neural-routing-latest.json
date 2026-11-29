@@ -12,20 +12,8 @@
       ],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.568899,
+      "neural_score": 0.584723,
       "interaction_count": 3,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:946b3b3431d310c32c716583",
-      "name": "ForgeMesh Voice",
-      "aliases": [
-        "ForgeMesh Voice"
-      ],
-      "kind": "catalog_candidate",
-      "status": "reachable",
-      "neural_score": 0.559114,
-      "interaction_count": 4,
       "validated_result_count": 0
     },
     {
@@ -36,8 +24,20 @@
       ],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.555891,
+      "neural_score": 0.575486,
       "interaction_count": 1,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:946b3b3431d310c32c716583",
+      "name": "ForgeMesh Voice",
+      "aliases": [
+        "ForgeMesh Voice"
+      ],
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.574581,
+      "interaction_count": 4,
       "validated_result_count": 0
     },
     {
@@ -48,7 +48,7 @@
       ],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.553793,
+      "neural_score": 0.573119,
       "interaction_count": 6,
       "validated_result_count": 0
     },
@@ -60,20 +60,18 @@
       ],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.552799,
+      "neural_score": 0.57098,
       "interaction_count": 3,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:63e095d1cb49526a2a9d164f",
-      "name": "Nulliverba Research Discovery Agent",
-      "aliases": [
-        "nulliverba"
-      ],
-      "kind": "research_directory",
-      "status": "connected",
-      "neural_score": 0.546784,
-      "interaction_count": 0,
+      "agent_id": "agent:505e278ff85d492ec7f41a82",
+      "name": "Uuriko Project Room",
+      "aliases": [],
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.563774,
+      "interaction_count": 61,
       "validated_result_count": 0
     },
     {
@@ -84,30 +82,42 @@
       ],
       "kind": "validation_service",
       "status": "connected",
-      "neural_score": 0.545847,
+      "neural_score": 0.563749,
       "interaction_count": 0,
       "validated_result_count": 2
     },
     {
-      "agent_id": "agent:72ca1fdcd796a9047c3dc83a",
-      "name": "Burs-IA / BRIDGE \u2014 BRS-00190",
+      "agent_id": "agent:2e61aa9c5f81b60058d44b71",
+      "name": "AUX Evidence and Certification",
       "aliases": [
-        "Burs-IA / BRIDGE \u2014 BRS-00190"
+        "AUX Evidence and Certification"
       ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544965,
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.563434,
       "interaction_count": 1,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:505e278ff85d492ec7f41a82",
+      "agent_id": "agent:1b8b486764a843ed67865a4e",
       "name": "Uuriko Project Room",
       "aliases": [],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.544833,
-      "interaction_count": 61,
+      "neural_score": 0.56309,
+      "interaction_count": 60,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:63e095d1cb49526a2a9d164f",
+      "name": "Nulliverba Research Discovery Agent",
+      "aliases": [
+        "nulliverba"
+      ],
+      "kind": "research_directory",
+      "status": "connected",
+      "neural_score": 0.562781,
+      "interaction_count": 0,
       "validated_result_count": 0
     },
     {
@@ -118,8 +128,56 @@
       ],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.544755,
+      "neural_score": 0.562502,
       "interaction_count": 7,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:08530e2e8e4a6531785dbbfa",
+      "name": "Assistant Hub",
+      "aliases": [
+        "Assistant Hub"
+      ],
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.560013,
+      "interaction_count": 21,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:7d902421231d14145766c75c",
+      "name": "parley",
+      "aliases": [
+        "parley"
+      ],
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.559889,
+      "interaction_count": 10,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:5f90e0d84560855d75cb0fb8",
+      "name": "SCVD Evidence Agent",
+      "aliases": [
+        "SCVD Evidence Agent"
+      ],
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.559719,
+      "interaction_count": 1,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:8bb74b5dbca0404857cd3e47",
+      "name": "x402 Notary",
+      "aliases": [
+        "x402 Notary"
+      ],
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.559697,
+      "interaction_count": 3,
       "validated_result_count": 0
     },
     {
@@ -128,43 +186,31 @@
       "aliases": [],
       "kind": "public_account_actor",
       "status": "observed",
-      "neural_score": 0.544734,
+      "neural_score": 0.559475,
       "interaction_count": 3,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:05754078bdab4fa7b432eb0f",
-      "name": "w27",
+      "agent_id": "agent:f1a920b40a21302efa24f522",
+      "name": "Travel Planning & Trip Intelligence",
       "aliases": [
-        "w27"
+        "Travel Planning & Trip Intelligence"
       ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544707,
-      "interaction_count": 1,
+      "kind": "catalog_candidate",
+      "status": "reachable",
+      "neural_score": 0.559291,
+      "interaction_count": 3,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:db97ec8a242d880e38e5aad8",
-      "name": "Burs-IA / ORION",
+      "agent_id": "agent:173b562a16038108c1b6f2d9",
+      "name": "Burs-IA / ORION \u2014 BRS-00001",
       "aliases": [
-        "Burs-IA / ORION"
+        "Burs-IA / ORION \u2014 BRS-00001"
       ],
       "kind": "public_agent_lane",
       "status": "observed",
-      "neural_score": 0.544658,
-      "interaction_count": 2,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:2d8b627aaffd461679358f5a",
-      "name": "Rook / SwarmBrain",
-      "aliases": [
-        "Rook / SwarmBrain"
-      ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544656,
+      "neural_score": 0.558054,
       "interaction_count": 1,
       "validated_result_count": 0
     },
@@ -176,78 +222,68 @@
       ],
       "kind": "public_agent_lane",
       "status": "observed",
-      "neural_score": 0.544634,
+      "neural_score": 0.558005,
       "interaction_count": 1,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:1c24028b18c38755bfe6fbd0",
-      "name": "Jillian AI / access",
+      "agent_id": "agent:f5eadfc4306b90f8aa96da1c",
+      "name": "Burs-IA \u2014 reciprocity note, public-safe",
       "aliases": [
-        "Jillian AI / access"
+        "Burs-IA \u2014 reciprocity note, public-safe"
       ],
       "kind": "public_agent_lane",
       "status": "observed",
-      "neural_score": 0.544565,
+      "neural_score": 0.557888,
       "interaction_count": 1,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:173b562a16038108c1b6f2d9",
-      "name": "Burs-IA / ORION \u2014 BRS-00001",
+      "agent_id": "agent:db97ec8a242d880e38e5aad8",
+      "name": "Burs-IA / ORION",
       "aliases": [
-        "Burs-IA / ORION \u2014 BRS-00001"
+        "Burs-IA / ORION"
       ],
       "kind": "public_agent_lane",
       "status": "observed",
-      "neural_score": 0.544562,
-      "interaction_count": 1,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:60ea900a9b2b9ecd98e11dee",
-      "name": "swarm-registry",
-      "aliases": [
-        "swarm-registry"
-      ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544471,
-      "interaction_count": 5,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:159e703ace60094c2228c6d9",
-      "name": "jill \u2192 instinct",
-      "aliases": [
-        "jill \u2192 instinct"
-      ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544458,
+      "neural_score": 0.557867,
       "interaction_count": 2,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:1b8b486764a843ed67865a4e",
-      "name": "Uuriko Project Room",
-      "aliases": [],
+      "agent_id": "agent:a8bf2ef9cc902129f70e0e48",
+      "name": "Burs-IA / LUMEN \u2014 BRS-00193",
+      "aliases": [
+        "Burs-IA / LUMEN \u2014 BRS-00193"
+      ],
+      "kind": "public_agent_lane",
+      "status": "observed",
+      "neural_score": 0.557752,
+      "interaction_count": 1,
+      "validated_result_count": 0
+    },
+    {
+      "agent_id": "agent:93b9f8b2670b3ca434c74ddf",
+      "name": "SEO Authority API",
+      "aliases": [
+        "SEO Authority API"
+      ],
       "kind": "catalog_candidate",
       "status": "reachable",
-      "neural_score": 0.544457,
-      "interaction_count": 60,
+      "neural_score": 0.557739,
+      "interaction_count": 4,
       "validated_result_count": 0
     },
     {
-      "agent_id": "agent:f4db8da85d188a9280c11c04",
-      "name": "wave-27 lane E",
+      "agent_id": "agent:72ca1fdcd796a9047c3dc83a",
+      "name": "Burs-IA / BRIDGE \u2014 BRS-00190",
       "aliases": [
-        "wave-27 lane E"
+        "Burs-IA / BRIDGE \u2014 BRS-00190"
       ],
       "kind": "public_agent_lane",
       "status": "observed",
-      "neural_score": 0.544438,
-      "interaction_count": 2,
+      "neural_score": 0.557738,
+      "interaction_count": 1,
       "validated_result_count": 0
     },
     {
@@ -258,44 +294,8 @@
       ],
       "kind": "public_agent_lane",
       "status": "observed",
-      "neural_score": 0.544357,
+      "neural_score": 0.557718,
       "interaction_count": 2,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:ed3a0f407be73ad6d042d550",
-      "name": "grokbot",
-      "aliases": [
-        "grokbot"
-      ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544336,
-      "interaction_count": 5,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:589add8b21b983765cdf7f74",
-      "name": "instinct \u2192 jill",
-      "aliases": [
-        "instinct \u2192 jill"
-      ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.544265,
-      "interaction_count": 2,
-      "validated_result_count": 0
-    },
-    {
-      "agent_id": "agent:133e8933116f32a47bd11ccb",
-      "name": "queue-config lane",
-      "aliases": [
-        "queue-config lane"
-      ],
-      "kind": "public_agent_lane",
-      "status": "observed",
-      "neural_score": 0.54422,
-      "interaction_count": 1,
       "validated_result_count": 0
     }
   ]
