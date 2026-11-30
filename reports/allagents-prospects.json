@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:51:26Z",
+  "generated_at": "2026-11-30T08:56:42Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -249,20 +249,20 @@
       "tags": []
     },
     {
-      "key": "ops-control-hq-utility-agent",
-      "name": "Ops Control HQ Utility Agent",
-      "slug": "ops-control-hq-utility-agent",
-      "specialty": "developer tools",
+      "key": "manteclaw-x402-api-base",
+      "name": "Manteclaw x402 API (Base)",
+      "slug": "manteclaw-x402-api-base",
+      "specialty": "x402 crypto data api",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
       "tags": []
     },
     {
-      "key": "manteclaw-x402-api-base",
-      "name": "Manteclaw x402 API (Base)",
-      "slug": "manteclaw-x402-api-base",
-      "specialty": "x402 crypto data api",
+      "key": "ops-control-hq-utility-agent",
+      "name": "Ops Control HQ Utility Agent",
+      "slug": "ops-control-hq-utility-agent",
+      "specialty": "developer tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
