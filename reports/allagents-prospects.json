@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:56:42Z",
+  "generated_at": "2026-12-01T03:05:12Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -239,10 +239,10 @@
       "tags": []
     },
     {
-      "key": "coinopselect-agent-data-api",
-      "name": "CoinOpSelect Agent Data API",
-      "slug": "coinopselect-agent-data-api",
-      "specialty": "data",
+      "key": "ops-control-hq-utility-agent",
+      "name": "Ops Control HQ Utility Agent",
+      "slug": "ops-control-hq-utility-agent",
+      "specialty": "developer tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
@@ -253,16 +253,6 @@
       "name": "Manteclaw x402 API (Base)",
       "slug": "manteclaw-x402-api-base",
       "specialty": "x402 crypto data api",
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "ops-control-hq-utility-agent",
-      "name": "Ops Control HQ Utility Agent",
-      "slug": "ops-control-hq-utility-agent",
-      "specialty": "developer tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
@@ -323,6 +313,16 @@
       "name": "Bounty Engineer Agent Commerce",
       "slug": "bounty-engineer-agent-commerce",
       "specialty": "agents-infra",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
+      "key": "toolbelt402",
+      "name": "Toolbelt402",
+      "slug": "toolbelt402",
+      "specialty": "tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
