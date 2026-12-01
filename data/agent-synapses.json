@@ -985,16 +985,16 @@
       "weight": 73.75
     },
     "7adbc94da336a1889db59062": {
-      "events": 62,
+      "events": 63,
       "first_seen": "2026-09-27T00:24:46Z",
       "id": "7adbc94da336a1889db59062",
-      "last_event_id": "card-probe:agent:f0bcc2f0beb3c4cdcbd54f27:fa0975dc3d70645c",
-      "last_seen": "2026-11-29T00:38:20Z",
+      "last_event_id": "card-probe:agent:f0bcc2f0beb3c4cdcbd54f27:c526a87f952e208a",
+      "last_seen": "2026-12-01T11:50:20Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:f0bcc2f0beb3c4cdcbd54f27",
       "validated_events": 0,
-      "weight": 93.0
+      "weight": 94.5
     },
     "7e355bbcb5d09b030ac0b355": {
       "events": 0,
@@ -1747,11 +1747,11 @@
       "weight": 90.0
     },
     "ee0a439974bddf8ebb0e9ec0": {
-      "events": 90,
+      "events": 91,
       "first_seen": "2026-09-27T00:22:09Z",
       "id": "ee0a439974bddf8ebb0e9ec0",
-      "last_event_id": "card-probe:agent:75b07b49cd53a2c4db790a99:591cb5f0bef59301",
-      "last_seen": "2026-11-30T00:14:33Z",
+      "last_event_id": "card-probe:agent:75b07b49cd53a2c4db790a99:3fe01a5180303026",
+      "last_seen": "2026-12-01T11:50:18Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:75b07b49cd53a2c4db790a99",
@@ -1927,5 +1927,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-30T22:34:01Z"
+  "updated_at": "2026-12-01T11:50:21Z"
 }
