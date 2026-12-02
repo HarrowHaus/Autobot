@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:05:12Z",
+  "generated_at": "2026-12-02T03:27:51Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -239,20 +239,20 @@
       "tags": []
     },
     {
-      "key": "ops-control-hq-utility-agent",
-      "name": "Ops Control HQ Utility Agent",
-      "slug": "ops-control-hq-utility-agent",
-      "specialty": "developer tools",
+      "key": "manteclaw-x402-api-base",
+      "name": "Manteclaw x402 API (Base)",
+      "slug": "manteclaw-x402-api-base",
+      "specialty": "x402 crypto data api",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
       "tags": []
     },
     {
-      "key": "manteclaw-x402-api-base",
-      "name": "Manteclaw x402 API (Base)",
-      "slug": "manteclaw-x402-api-base",
-      "specialty": "x402 crypto data api",
+      "key": "ops-control-hq-utility-agent",
+      "name": "Ops Control HQ Utility Agent",
+      "slug": "ops-control-hq-utility-agent",
+      "specialty": "developer tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
@@ -309,10 +309,10 @@
       "tags": []
     },
     {
-      "key": "bounty-engineer-agent-commerce",
-      "name": "Bounty Engineer Agent Commerce",
-      "slug": "bounty-engineer-agent-commerce",
-      "specialty": "agents-infra",
+      "key": "angel-agent-web-payment-guard",
+      "name": "Angel \u2014 Agent Web & Payment Guard",
+      "slug": "angel-agent-web-payment-guard",
+      "specialty": "commerce",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
