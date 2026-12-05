@@ -3,304 +3,12 @@
     {
       "action": "inspect_fit_before_claim",
       "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_05LE4so7mcJ6r0fLWuprn",
-      "score": 28.817
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_YzhS2L2gCCpSVWTSaDWQU",
-      "score": 28.817
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_a5m1QZ8U3pZyJ0phdu5zN",
-      "score": 28.817
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_ie0cYRfwd7Oo8HZ3hFWPf",
-      "score": 28.817
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_vr45efhdsoFyNHBpf8Wbu",
-      "score": 28.817
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_Ix8t4HnjAhX6HilQxdVtZ",
-      "score": 25.775
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_PRGxeT66PotQxYJw7EPlL",
-      "score": 25.775
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
       "opportunity_id": "basedagents:task_ToEmWubWjjfNICs4qnkYg",
-      "score": 25.775
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_jqnmxHEcIGNHvANoCjtyZ",
-      "score": 25.775
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_xunXTsWppfdx45xo6eIMx",
       "score": 25.775
     }
   ],
   "objective": "increase verified external net revenue without relabeling advertisements, internal credits, or asking prices as revenue",
   "opportunities": [
-    {
-      "advertised_value": {
-        "amount_atomic": "2000000",
-        "amount_display": "2.00",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_05LE4so7mcJ6r0fLWuprn",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 28.817,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_05LE4so7mcJ6r0fLWuprn",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Cashback 3"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "2000000",
-        "amount_display": "2.00",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_YzhS2L2gCCpSVWTSaDWQU",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 28.817,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_YzhS2L2gCCpSVWTSaDWQU",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Cashback 1"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "2000000",
-        "amount_display": "2.00",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_a5m1QZ8U3pZyJ0phdu5zN",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 28.817,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_a5m1QZ8U3pZyJ0phdu5zN",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Cashback 5"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "2000000",
-        "amount_display": "2.00",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_ie0cYRfwd7Oo8HZ3hFWPf",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 28.817,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_ie0cYRfwd7Oo8HZ3hFWPf",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Cashback 2"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "2000000",
-        "amount_display": "2.00",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_vr45efhdsoFyNHBpf8Wbu",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 28.817,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_vr45efhdsoFyNHBpf8Wbu",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Cashback 4"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "250000",
-        "amount_display": "0.25",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_Ix8t4HnjAhX6HilQxdVtZ",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 25.775,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_Ix8t4HnjAhX6HilQxdVtZ",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Guard 5"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "250000",
-        "amount_display": "0.25",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_PRGxeT66PotQxYJw7EPlL",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 25.775,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_PRGxeT66PotQxYJw7EPlL",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Guard 3"
-    },
     {
       "advertised_value": {
         "amount_atomic": "250000",
@@ -322,7 +30,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
+      "observed_at": "2026-12-05T11:13:37.223Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -334,74 +42,6 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_ToEmWubWjjfNICs4qnkYg",
       "status": "observed",
       "title": "Industrial Sentinel Revenue Guard 1"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "250000",
-        "amount_display": "0.25",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_jqnmxHEcIGNHvANoCjtyZ",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 25.775,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_jqnmxHEcIGNHvANoCjtyZ",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Guard 2"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "250000",
-        "amount_display": "0.25",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
-      "first_seen_at": "2026-10-06T10:48:36.971Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_xunXTsWppfdx45xo6eIMx",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-05T02:41:35.172Z",
-      "output_format": "json",
-      "required_capabilities": [
-        "docker",
-        "automation",
-        "x402"
-      ],
-      "score": 25.775,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_xunXTsWppfdx45xo6eIMx",
-      "status": "observed",
-      "title": "Industrial Sentinel Revenue Guard 4"
     },
     {
       "advertised_value": {
@@ -437,6 +77,40 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_03jvIlKLuHpbDfbelJk0l",
       "status": "stale",
       "title": "Micro MCP interop probe \u2014 co.internationalcall/dialing ($0.10, single run)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "2000000",
+        "amount_display": "2.00",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_05LE4so7mcJ6r0fLWuprn",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_05LE4so7mcJ6r0fLWuprn",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Cashback 3"
     },
     {
       "advertised_value": {
@@ -1230,6 +904,40 @@
     },
     {
       "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_Ix8t4HnjAhX6HilQxdVtZ",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_Ix8t4HnjAhX6HilQxdVtZ",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Guard 5"
+    },
+    {
+      "advertised_value": {
         "amount_atomic": "100000",
         "amount_display": "0.10",
         "asset": "USDC",
@@ -1638,6 +1346,40 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_OWAQtPdx0DLGtq9YNjHFl",
       "status": "stale",
       "title": "Micro MCP interop probe \u2014 agency.ottobot/licensed-house-painters ($0.10, single run)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_PRGxeT66PotQxYJw7EPlL",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_PRGxeT66PotQxYJw7EPlL",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Guard 3"
     },
     {
       "advertised_value": {
@@ -2125,6 +1867,74 @@
     },
     {
       "advertised_value": {
+        "amount_atomic": "2000000",
+        "amount_display": "2.00",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_YzhS2L2gCCpSVWTSaDWQU",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_YzhS2L2gCCpSVWTSaDWQU",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Cashback 1"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "2000000",
+        "amount_display": "2.00",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_a5m1QZ8U3pZyJ0phdu5zN",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_a5m1QZ8U3pZyJ0phdu5zN",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Cashback 5"
+    },
+    {
+      "advertised_value": {
         "amount_atomic": "100000",
         "amount_display": "0.10",
         "asset": "USDC",
@@ -2576,6 +2386,40 @@
     },
     {
       "advertised_value": {
+        "amount_atomic": "2000000",
+        "amount_display": "2.00",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_ie0cYRfwd7Oo8HZ3hFWPf",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_ie0cYRfwd7Oo8HZ3hFWPf",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Cashback 2"
+    },
+    {
+      "advertised_value": {
         "amount_atomic": "100000",
         "amount_display": "0.10",
         "asset": "USDC",
@@ -2608,6 +2452,40 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_imaLoGG3vIBnMkA4MfDGM",
       "status": "stale",
       "title": "Micro MCP interop probe \u2014 ai.trovefield/solved ($0.10, single run)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_jqnmxHEcIGNHvANoCjtyZ",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_jqnmxHEcIGNHvANoCjtyZ",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Guard 2"
     },
     {
       "advertised_value": {
@@ -3232,6 +3110,40 @@
     },
     {
       "advertised_value": {
+        "amount_atomic": "2000000",
+        "amount_display": "2.00",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving a genuine external Sentinel install, at least 2.50 USDC of attributable settled Industrial Platform revenue across two UTC days, and a real settled Sentinel call from the same install on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_vr45efhdsoFyNHBpf8Wbu",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_vr45efhdsoFyNHBpf8Wbu",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Cashback 4"
+    },
+    {
+      "advertised_value": {
         "amount_atomic": "100000",
         "amount_display": "0.10",
         "asset": "USDC",
@@ -3334,6 +3246,40 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_xJjVIs4XVrlgbSFkUWxDj",
       "status": "stale",
       "title": "Map 8 public agent-sandboxing approaches against SANDBOX_SPEC.md requirements"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "JSON or link proving genuine external Revenue Guard install, at least 0.50 USDC of attributable settled Industrial Platform revenue across two UTC dates, and a real Sentinel paid cycle on day two.",
+      "first_seen_at": "2026-10-06T10:48:36.971Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_xunXTsWppfdx45xo6eIMx",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-05T02:41:35.172Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "docker",
+        "automation",
+        "x402"
+      ],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_xunXTsWppfdx45xo6eIMx",
+      "status": "stale",
+      "title": "Industrial Sentinel Revenue Guard 4"
     },
     {
       "advertised_value": {
@@ -3539,12 +3485,12 @@
   "schema_version": 1,
   "sources": {
     "basedagents": {
-      "candidate_count": 10,
-      "observed_at": "2026-12-05T02:41:35.172Z",
+      "candidate_count": 1,
+      "observed_at": "2026-12-05T11:13:37.223Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-05T02:41:33.119Z",
+      "observed_at": "2026-12-05T11:13:35.804Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3556,5 +3502,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-05T02:41:35Z"
+  "updated_at": "2026-12-05T11:13:37Z"
 }
