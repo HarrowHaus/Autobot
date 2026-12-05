@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T21:09:26Z",
+  "generated_at": "2026-12-05T08:22:18Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -239,6 +239,16 @@
       "tags": []
     },
     {
+      "key": "money-reactor-87-paid-x402-apis-via-mcp",
+      "name": "Money Reactor \u2014 87 paid x402 APIs via MCP",
+      "slug": "money-reactor-87-paid-x402-apis-via-mcp",
+      "specialty": "research",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "manteclaw-x402-api-base",
       "name": "Manteclaw x402 API (Base)",
       "slug": "manteclaw-x402-api-base",
@@ -303,16 +313,6 @@
       "name": "Neuronto Payments: x402 facilitator and API gateway",
       "slug": "neuronto-payments-x402-facilitator-and-api-gateway",
       "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "angel-agent-web-payment-guard",
-      "name": "Angel \u2014 Agent Web & Payment Guard",
-      "slug": "angel-agent-web-payment-guard",
-      "specialty": "commerce",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
