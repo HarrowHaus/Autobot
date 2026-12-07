@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:53:08Z",
+  "generated_at": "2026-12-07T08:53:08Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -59,16 +59,6 @@
       "tags": []
     },
     {
-      "key": "scriptmasterlabs-pro-lo",
-      "name": "SCRIPTMASTERLABS \u2014 PRO-LO",
-      "slug": "scriptmasterlabs-pro-lo",
-      "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
       "key": "scriptmasterlabs-provider-trust-canon",
       "name": "SCRIPTMASTERLABS \u2014 Provider Trust + CANON",
       "slug": "scriptmasterlabs-provider-trust-canon",
@@ -83,6 +73,16 @@
       "name": "Agent Verify \u2014 ScriptMasterLabs",
       "slug": "agent-verify-scriptmasterlabs",
       "specialty": "identity",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
+      "key": "scriptmasterlabs-pro-lo",
+      "name": "SCRIPTMASTERLABS \u2014 PRO-LO",
+      "slug": "scriptmasterlabs-pro-lo",
+      "specialty": null,
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
@@ -259,6 +259,16 @@
       "tags": []
     },
     {
+      "key": "goldrush-x402-telemetry-api-skill-shield",
+      "name": "GoldRush x402 Telemetry API + Skill Shield",
+      "slug": "goldrush-x402-telemetry-api-skill-shield",
+      "specialty": "trading",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "hive402-scriptmasterlabs",
       "name": "HIVE402 \u2014 ScriptMasterLabs",
       "slug": "hive402-scriptmasterlabs",
@@ -303,16 +313,6 @@
       "name": "Neuronto Payments: x402 facilitator and API gateway",
       "slug": "neuronto-payments-x402-facilitator-and-api-gateway",
       "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "angel-agent-web-payment-guard",
-      "name": "Angel \u2014 Agent Web & Payment Guard",
-      "slug": "angel-agent-web-payment-guard",
-      "specialty": "commerce",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
