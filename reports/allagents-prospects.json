@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:59:48Z",
+  "generated_at": "2026-12-09T11:56:21Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -239,6 +239,16 @@
       "tags": []
     },
     {
+      "key": "myworker-20-paid-crypto-ai-micro-apis-x402",
+      "name": "Myworker \u2014 20 paid crypto & AI micro-APIs (x402)",
+      "slug": "myworker-20-paid-crypto-ai-micro-apis-x402",
+      "specialty": "trading",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "money-reactor-87-paid-x402-apis-via-mcp",
       "name": "Money Reactor \u2014 87 paid x402 APIs via MCP",
       "slug": "money-reactor-87-paid-x402-apis-via-mcp",
@@ -313,16 +323,6 @@
       "name": "Neuronto Payments: x402 facilitator and API gateway",
       "slug": "neuronto-payments-x402-facilitator-and-api-gateway",
       "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "toolbelt402",
-      "name": "Toolbelt402",
-      "slug": "toolbelt402",
-      "specialty": "tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
