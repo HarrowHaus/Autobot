@@ -30,7 +30,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-08T20:54:53.094Z",
+      "observed_at": "2026-12-09T06:11:51.796Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -3486,11 +3486,11 @@
   "sources": {
     "basedagents": {
       "candidate_count": 1,
-      "observed_at": "2026-12-08T20:54:53.094Z",
+      "observed_at": "2026-12-09T06:11:51.796Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-08T20:54:50.729Z",
+      "observed_at": "2026-12-09T06:11:49.923Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3502,5 +3502,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-08T20:54:53Z"
+  "updated_at": "2026-12-09T06:11:52Z"
 }
