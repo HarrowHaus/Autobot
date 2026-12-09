@@ -3,12 +3,186 @@
     {
       "action": "inspect_fit_before_claim",
       "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_1DHaZZ5cbAuTh2iAdhyPk",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_5qsq0r40NPwM8tdg2Qd2f",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_C7sYCGeCWa0rhfE9nkipz",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_Ix5YbBrnlMtCmG3S6XU27",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
       "opportunity_id": "basedagents:task_ToEmWubWjjfNICs4qnkYg",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_UNIUeH6q03ZMAWqZlbxUs",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_XxSUnXI89JQjQBgjaEws6",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_ZLeFKmhtQEjwuMSeEd9S4",
+      "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_hcYMsQvPSj45qFMjbSbui",
       "score": 25.775
     }
   ],
   "objective": "increase verified external net revenue without relabeling advertisements, internal credits, or asking prices as revenue",
   "opportunities": [
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_1DHaZZ5cbAuTh2iAdhyPk",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_1DHaZZ5cbAuTh2iAdhyPk",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_5qsq0r40NPwM8tdg2Qd2f",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_5qsq0r40NPwM8tdg2Qd2f",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_C7sYCGeCWa0rhfE9nkipz",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_C7sYCGeCWa0rhfE9nkipz",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_Ix5YbBrnlMtCmG3S6XU27",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_Ix5YbBrnlMtCmG3S6XU27",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
     {
       "advertised_value": {
         "amount_atomic": "250000",
@@ -30,7 +204,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-09T06:11:51.796Z",
+      "observed_at": "2026-12-09T21:46:43.544Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -42,6 +216,186 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_ToEmWubWjjfNICs4qnkYg",
       "status": "observed",
       "title": "Industrial Sentinel Revenue Guard 1"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_UNIUeH6q03ZMAWqZlbxUs",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_UNIUeH6q03ZMAWqZlbxUs",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_VGefDslFqDFkxJfrOidkI",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_XxSUnXI89JQjQBgjaEws6",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_XxSUnXI89JQjQBgjaEws6",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_ZLeFKmhtQEjwuMSeEd9S4",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_ZLeFKmhtQEjwuMSeEd9S4",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_hcYMsQvPSj45qFMjbSbui",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_hcYMsQvPSj45qFMjbSbui",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_kNCwZ9a8cvzyF9OrdWp7A",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-09T21:46:43.544Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 25.775,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_kNCwZ9a8cvzyF9OrdWp7A",
+      "status": "observed",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
     },
     {
       "advertised_value": {
@@ -3485,12 +3839,12 @@
   "schema_version": 1,
   "sources": {
     "basedagents": {
-      "candidate_count": 1,
-      "observed_at": "2026-12-09T06:11:51.796Z",
+      "candidate_count": 11,
+      "observed_at": "2026-12-09T21:46:43.544Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-09T06:11:49.923Z",
+      "observed_at": "2026-12-09T21:46:40.702Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3502,5 +3856,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-09T06:11:52Z"
+  "updated_at": "2026-12-09T21:46:43Z"
 }
