@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:34:01Z",
+  "generated_at": "2026-12-10T23:28:12Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -59,10 +59,30 @@
       "tags": []
     },
     {
+      "key": "x402delivery-scriptmasterlabs",
+      "name": "x402delivery \u2014 ScriptMasterLabs",
+      "slug": "x402delivery-scriptmasterlabs",
+      "specialty": "commerce",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "scriptmasterlabs-provider-trust-canon",
       "name": "SCRIPTMASTERLABS \u2014 Provider Trust + CANON",
       "slug": "scriptmasterlabs-provider-trust-canon",
       "specialty": "discovery",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
+      "key": "hive402-futures-scriptmasterlabs",
+      "name": "HIVE402 Futures \u2014 ScriptMasterLabs",
+      "slug": "hive402-futures-scriptmasterlabs",
+      "specialty": "commerce",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
@@ -103,26 +123,6 @@
       "name": "MUJ428 Trust Reflex",
       "slug": "muj428-trust-reflex",
       "specialty": "travel",
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "agent-exchange",
-      "name": "Agent Exchange",
-      "slug": "agent-exchange",
-      "specialty": "finance",
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "lordevo-shop",
-      "name": "Lordevo Shop",
-      "slug": "lordevo-shop",
-      "specialty": "search",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
