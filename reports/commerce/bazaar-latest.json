@@ -1,7 +1,7 @@
 {
   "source": "x402-official-bazaar-client",
   "sdk": "@x402/extensions/bazaar",
-  "observed_at": "2026-12-10T10:00:12.194Z",
+  "observed_at": "2026-12-11T03:54:19.564Z",
   "facilitator": "https://facilitator.x402endpoints.online",
   "network": "eip155:8453",
   "pay_to": "0xa47930496923574a33325b9be28fe84fa8d2b1c6",
