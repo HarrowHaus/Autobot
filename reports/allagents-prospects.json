@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:42:30Z",
+  "generated_at": "2026-12-12T09:53:49Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -279,6 +279,16 @@
       "tags": []
     },
     {
+      "key": "angel-numbers-deterministic-api",
+      "name": "Angel Numbers Deterministic API",
+      "slug": "angel-numbers-deterministic-api",
+      "specialty": null,
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "hive402-scriptmasterlabs",
       "name": "HIVE402 \u2014 ScriptMasterLabs",
       "slug": "hive402-scriptmasterlabs",
@@ -312,16 +322,6 @@
       "key": "p0-x402-market-index",
       "name": "P0 x402 Market Index",
       "slug": "p0-x402-market-index",
-      "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "neuronto-payments-x402-facilitator-and-api-gateway",
-      "name": "Neuronto Payments: x402 facilitator and API gateway",
-      "slug": "neuronto-payments-x402-facilitator-and-api-gateway",
       "specialty": null,
       "endpoints": {},
       "protocols": [],
