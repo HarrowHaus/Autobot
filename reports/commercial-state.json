@@ -48,7 +48,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-12T11:31:50.538Z",
+      "observed_at": "2026-12-13T03:19:53.984Z",
       "output_format": "json",
       "required_capabilities": [],
       "score": 25.775,
@@ -78,7 +78,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-12T11:31:50.538Z",
+      "observed_at": "2026-12-13T03:19:53.984Z",
       "output_format": "json",
       "required_capabilities": [],
       "score": 25.775,
@@ -108,7 +108,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-12T11:31:50.538Z",
+      "observed_at": "2026-12-13T03:19:53.984Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -142,7 +142,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-12T11:31:50.538Z",
+      "observed_at": "2026-12-13T03:19:53.984Z",
       "output_format": "json",
       "required_capabilities": [],
       "score": 25.775,
@@ -3804,11 +3804,11 @@
   "sources": {
     "basedagents": {
       "candidate_count": 4,
-      "observed_at": "2026-12-12T11:31:50.538Z",
+      "observed_at": "2026-12-13T03:19:53.984Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-12T11:31:49.055Z",
+      "observed_at": "2026-12-13T03:19:51.792Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3820,5 +3820,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-12T11:31:51Z"
+  "updated_at": "2026-12-13T03:19:54Z"
 }
