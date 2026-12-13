@@ -17,12 +17,6 @@
       "gate": "analysis_only",
       "opportunity_id": "basedagents:task_ToEmWubWjjfNICs4qnkYg",
       "score": 25.775
-    },
-    {
-      "action": "inspect_fit_before_claim",
-      "gate": "analysis_only",
-      "opportunity_id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
-      "score": 25.775
     }
   ],
   "objective": "increase verified external net revenue without relabeling advertisements, internal credits, or asking prices as revenue",
@@ -48,7 +42,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-13T03:19:53.984Z",
+      "observed_at": "2026-12-13T18:31:05.649Z",
       "output_format": "json",
       "required_capabilities": [],
       "score": 25.775,
@@ -78,7 +72,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-13T03:19:53.984Z",
+      "observed_at": "2026-12-13T18:31:05.649Z",
       "output_format": "json",
       "required_capabilities": [],
       "score": 25.775,
@@ -108,7 +102,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-13T03:19:53.984Z",
+      "observed_at": "2026-12-13T18:31:05.649Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -120,36 +114,6 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_ToEmWubWjjfNICs4qnkYg",
       "status": "observed",
       "title": "Industrial Sentinel Revenue Guard 1"
-    },
-    {
-      "advertised_value": {
-        "amount_atomic": "250000",
-        "amount_display": "0.25",
-        "asset": "USDC",
-        "network": "eip155:8453"
-      },
-      "claimable": true,
-      "earned_revenue_atomic": "0",
-      "evidence": {
-        "escrow": null,
-        "payment_status": "pending"
-      },
-      "execution_gate": "analysis_only",
-      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
-      "first_seen_at": "2026-12-09T21:46:43.544Z",
-      "funding_evidence": "advertised_bounty",
-      "id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
-      "kind": "paid_task",
-      "matched_capabilities": [],
-      "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-13T03:19:53.984Z",
-      "output_format": "json",
-      "required_capabilities": [],
-      "score": 25.775,
-      "source": "basedagents",
-      "source_ref": "https://api.basedagents.ai/v1/tasks/task_VGefDslFqDFkxJfrOidkI",
-      "status": "observed",
-      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
     },
     {
       "advertised_value": {
@@ -1888,6 +1852,36 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_UzInXWw0waQhZrtrHNEPF",
       "status": "stale",
       "title": "Micro MCP interop probe \u2014 ai.robowrite/mcp ($0.10, single run)"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "250000",
+        "amount_display": "0.25",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "{\"did\": \"did:moltrust:<id>\"}",
+      "first_seen_at": "2026-12-09T21:46:43.544Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "none",
+      "observed_at": "2026-12-13T03:19:53.984Z",
+      "output_format": "json",
+      "required_capabilities": [],
+      "score": 0.0,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_VGefDslFqDFkxJfrOidkI",
+      "status": "stale",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
     },
     {
       "advertised_value": {
@@ -3803,12 +3797,12 @@
   "schema_version": 1,
   "sources": {
     "basedagents": {
-      "candidate_count": 4,
-      "observed_at": "2026-12-13T03:19:53.984Z",
+      "candidate_count": 3,
+      "observed_at": "2026-12-13T18:31:05.649Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-13T03:19:51.792Z",
+      "observed_at": "2026-12-13T18:31:02.829Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3820,5 +3814,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-13T03:19:54Z"
+  "updated_at": "2026-12-13T18:31:06Z"
 }
