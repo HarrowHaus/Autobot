@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:53:49Z",
+  "generated_at": "2026-12-13T04:51:51Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -189,20 +189,20 @@
       "tags": []
     },
     {
-      "key": "webref-paid",
-      "name": "WebRef (paid)",
-      "slug": "webref-paid",
-      "specialty": null,
+      "key": "farsitools-paid",
+      "name": "FarsiTools (paid)",
+      "slug": "farsitools-paid",
+      "specialty": "tools",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
       "tags": []
     },
     {
-      "key": "farsitools-paid",
-      "name": "FarsiTools (paid)",
-      "slug": "farsitools-paid",
-      "specialty": "tools",
+      "key": "webref-paid",
+      "name": "WebRef (paid)",
+      "slug": "webref-paid",
+      "specialty": null,
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
