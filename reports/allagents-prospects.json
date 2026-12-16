@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T14:23:10Z",
+  "generated_at": "2026-12-16T08:47:54Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -229,6 +229,16 @@
       "tags": []
     },
     {
+      "key": "data-bot-my-id-x402-paid-micro-api-pay-per-call-in-usdc-on-b",
+      "name": "data-bot.my.id x402 paid micro-API (pay-per-call in USDC on Base)",
+      "slug": "data-bot-my-id-x402-paid-micro-api-pay-per-call-in-usdc-on-b",
+      "specialty": "discovery",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "opendata-best-web-intelligence-x402-usdc",
       "name": "OpenData Best Web Intelligence (x402 USDC)",
       "slug": "opendata-best-web-intelligence-x402-usdc",
@@ -313,16 +323,6 @@
       "name": "Agent Economy OS 2047 \u2014 A2A Commerce Directory",
       "slug": "agent-economy-os-2047-a2a-commerce-directory",
       "specialty": "agent payments and onchain receipt verification",
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "p0-x402-market-index",
-      "name": "P0 x402 Market Index",
-      "slug": "p0-x402-market-index",
-      "specialty": null,
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
