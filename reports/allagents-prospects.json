@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:41:19Z",
+  "generated_at": "2026-12-19T12:43:07Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -249,6 +249,16 @@
       "tags": []
     },
     {
+      "key": "agent-micro-api-x402-paid-tools",
+      "name": "Agent Micro-API (x402 paid tools)",
+      "slug": "agent-micro-api-x402-paid-tools",
+      "specialty": "tools",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "myworker-20-paid-crypto-ai-micro-apis-x402",
       "name": "Myworker \u2014 20 paid crypto & AI micro-APIs (x402)",
       "slug": "myworker-20-paid-crypto-ai-micro-apis-x402",
@@ -303,16 +313,6 @@
       "name": "Angel Numbers Deterministic API",
       "slug": "angel-numbers-deterministic-api",
       "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "hive402-scriptmasterlabs",
-      "name": "HIVE402 \u2014 ScriptMasterLabs",
-      "slug": "hive402-scriptmasterlabs",
-      "specialty": "commerce",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
