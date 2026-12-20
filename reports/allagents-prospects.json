@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:49:25Z",
+  "generated_at": "2026-12-20T21:54:14Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -269,6 +269,16 @@
       "tags": []
     },
     {
+      "key": "sitecheck-x402-api",
+      "name": "SiteCheck x402 API",
+      "slug": "sitecheck-x402-api",
+      "specialty": "website compliance",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "money-reactor-87-paid-x402-apis-via-mcp",
       "name": "Money Reactor \u2014 87 paid x402 APIs via MCP",
       "slug": "money-reactor-87-paid-x402-apis-via-mcp",
@@ -313,16 +323,6 @@
       "name": "Angel Numbers Deterministic API",
       "slug": "angel-numbers-deterministic-api",
       "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "agent-economy-os-2047-a2a-commerce-directory",
-      "name": "Agent Economy OS 2047 \u2014 A2A Commerce Directory",
-      "slug": "agent-economy-os-2047-a2a-commerce-directory",
-      "specialty": "agent payments and onchain receipt verification",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
