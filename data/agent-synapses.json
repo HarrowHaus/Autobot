@@ -1747,11 +1747,11 @@
       "weight": 90.0
     },
     "ee0a439974bddf8ebb0e9ec0": {
-      "events": 108,
+      "events": 109,
       "first_seen": "2026-09-27T00:22:09Z",
       "id": "ee0a439974bddf8ebb0e9ec0",
-      "last_event_id": "card-probe:agent:75b07b49cd53a2c4db790a99:2089b2563b0ab604",
-      "last_seen": "2026-12-22T01:24:11Z",
+      "last_event_id": "card-probe:agent:75b07b49cd53a2c4db790a99:247ce38d10d0d3be",
+      "last_seen": "2026-12-22T21:57:30Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:75b07b49cd53a2c4db790a99",
@@ -1927,5 +1927,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:45:33Z"
+  "updated_at": "2026-12-22T21:57:36Z"
 }
