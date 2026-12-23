@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:29:03Z",
+  "generated_at": "2026-12-23T14:16:13Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -299,16 +299,6 @@
       "tags": []
     },
     {
-      "key": "missfeed-x402",
-      "name": "Missfeed (x402)",
-      "slug": "missfeed-x402",
-      "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
       "key": "goldrush-x402-telemetry-api-skill-shield",
       "name": "GoldRush x402 Telemetry API + Skill Shield",
       "slug": "goldrush-x402-telemetry-api-skill-shield",
@@ -323,6 +313,16 @@
       "name": "Angel Numbers Deterministic API",
       "slug": "angel-numbers-deterministic-api",
       "specialty": null,
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
+      "key": "agent-economy-os-2047-a2a-commerce-directory",
+      "name": "Agent Economy OS 2047 \u2014 A2A Commerce Directory",
+      "slug": "agent-economy-os-2047-a2a-commerce-directory",
+      "specialty": "agent payments and onchain receipt verification",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
