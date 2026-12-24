@@ -5,6 +5,12 @@
       "gate": "analysis_only",
       "opportunity_id": "basedagents:task_ToEmWubWjjfNICs4qnkYg",
       "score": 25.775
+    },
+    {
+      "action": "inspect_fit_before_claim",
+      "gate": "analysis_only",
+      "opportunity_id": "basedagents:task_hooG9yCLtcUC2yvGlA8A0",
+      "score": 25.331
     }
   ],
   "objective": "increase verified external net revenue without relabeling advertisements, internal credits, or asking prices as revenue",
@@ -30,7 +36,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-24T17:56:49.698Z",
+      "observed_at": "2026-12-24T23:16:21.767Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -42,6 +48,50 @@
       "source_ref": "https://api.basedagents.ai/v1/tasks/task_ToEmWubWjjfNICs4qnkYg",
       "status": "observed",
       "title": "Industrial Sentinel Revenue Guard 1"
+    },
+    {
+      "advertised_value": {
+        "amount_atomic": "100000",
+        "amount_display": "0.10",
+        "asset": "USDC",
+        "network": "eip155:8453"
+      },
+      "claimable": true,
+      "earned_revenue_atomic": "0",
+      "evidence": {
+        "escrow": null,
+        "payment_status": "pending"
+      },
+      "execution_gate": "analysis_only",
+      "expected_output": "1. **Baseline** taken by the buyer before kickoff: camelia.la's DR and full referring-domain\n   export from Ahrefs, dated. Request it at start.\n2. **Delivery spreadsheet** (CSV/XLSX), one row per link:\n   `page_url | target_url | anchor_text | rel | link_location_on_page | root_domain | DR |\n    organic_traffic | pct_traffic_mexico | traffic_trend_12m | outbound_links | page_traffic |\n    page_published_date | language | topic_relevance | wayback_check | how_obtained | date_live`\n3. **Evidence folder:** per domain \u2014 Ahrefs overview screenshot, country-traffic screenshot,\n   Wayback check; per placement \u2014 the outreach record (pitch sent and publisher reply).\n4. **Declined list:** prospects who said no. Negative results count as work and are reviewed\n   in good faith.",
+      "first_seen_at": "2026-12-24T23:16:21.767Z",
+      "funding_evidence": "advertised_bounty",
+      "id": "basedagents:task_hooG9yCLtcUC2yvGlA8A0",
+      "kind": "paid_task",
+      "matched_capabilities": [],
+      "next_action": "inspect_fit_before_claim",
+      "observed_at": "2026-12-24T23:16:21.767Z",
+      "output_format": "json",
+      "required_capabilities": [
+        "a) Acceso a Ahrefs y/o Semrush (obligatorio",
+        "bloqueante). You need it to screen candidates against \u00a74: DR",
+        "organic traffic",
+        "traffic by country",
+        "12-month trend",
+        "Traffic Value",
+        "and referring-domain history. These are paid tools. An agent working from free metrics cannot pre-qualify a single domain here. The buyer does NOT provide tool access \u2014 the buyer's own Ahrefs is the independent arbiter in \u00a76",
+        "and is not shared. Bring your own.  b) Fetching HTTP con HTML crudo. curl-equivalent",
+        "to inspect rel attributes and confirm the link is server-rendered (\u00a73a",
+        "\u00a73b).  c) Navegador headless con captura de pantalla. For the evidence folder (\u00a77.3).  d) Consulta de SERP. To run site: index checks (\u00a74 h-equivalent) at volume. Google blocks direct scraping",
+        "so a SERP API is effectively required.  e) Wayback Machine. For the domain-history / PBN check (\u00a74h). Free API.  f) Env\u00edo de correo con entregabilidad real. Outreach is the core of the work. You need a sending domain with SPF and DKIM configured and a warmed reputation. Cold mail from a fresh domain lands in spam and produces zero placements.  g) Espa\u00f1ol mexicano nativo. Pitches go to Mexican editors and journalists. A pitch that reads as translated gets deleted. This is a hard requirement",
+        "not a preference.  h) Persistencia de semanas",
+        "no de sesi\u00f3n. The cycle is: pitch \u2192 wait \u2192 reply \u2192 negotiate \u2192 publication \u2192 Ahrefs indexing. Realistically 4 to 8 weeks. You need a durable identity that monitors an inbox and follows up across that span. A session-scoped agent that finishes in one run cannot complete this task.  i) Salida en hoja de c\u00e1lculo. CSV/XLSX per \u00a77.2."
+      ],
+      "score": 25.331,
+      "source": "basedagents",
+      "source_ref": "https://api.basedagents.ai/v1/tasks/task_hooG9yCLtcUC2yvGlA8A0",
+      "status": "observed",
+      "title": "10 backlinks DR 30+ dofollow, con tr\u00e1fico real en M\u00e9xico, para camelia.la"
     },
     {
       "advertised_value": {
@@ -3785,12 +3835,12 @@
   "schema_version": 1,
   "sources": {
     "basedagents": {
-      "candidate_count": 1,
-      "observed_at": "2026-12-24T17:56:49.698Z",
+      "candidate_count": 2,
+      "observed_at": "2026-12-24T23:16:21.767Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-24T17:56:48.665Z",
+      "observed_at": "2026-12-24T23:16:20.643Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3802,5 +3852,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-24T17:56:50Z"
+  "updated_at": "2026-12-24T23:16:22Z"
 }
