@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:20:39Z",
+  "generated_at": "2026-12-24T23:12:58Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -289,6 +289,16 @@
       "tags": []
     },
     {
+      "key": "coinopselect-agent-data-api",
+      "name": "CoinOpSelect Agent Data API",
+      "slug": "coinopselect-agent-data-api",
+      "specialty": "data",
+      "endpoints": {},
+      "protocols": [],
+      "capabilities": {},
+      "tags": []
+    },
+    {
       "key": "ops-control-hq-utility-agent",
       "name": "Ops Control HQ Utility Agent",
       "slug": "ops-control-hq-utility-agent",
@@ -313,16 +323,6 @@
       "name": "Angel Numbers Deterministic API",
       "slug": "angel-numbers-deterministic-api",
       "specialty": null,
-      "endpoints": {},
-      "protocols": [],
-      "capabilities": {},
-      "tags": []
-    },
-    {
-      "key": "agent-economy-os-2047-a2a-commerce-directory",
-      "name": "Agent Economy OS 2047 \u2014 A2A Commerce Directory",
-      "slug": "agent-economy-os-2047-a2a-commerce-directory",
-      "specialty": "agent payments and onchain receipt verification",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
