@@ -36,7 +36,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-25T23:13:28.273Z",
+      "observed_at": "2026-12-26T03:24:39.479Z",
       "output_format": "json",
       "required_capabilities": [
         "docker",
@@ -70,7 +70,7 @@
       "kind": "paid_task",
       "matched_capabilities": [],
       "next_action": "inspect_fit_before_claim",
-      "observed_at": "2026-12-25T23:13:28.273Z",
+      "observed_at": "2026-12-26T03:24:39.479Z",
       "output_format": "json",
       "required_capabilities": [
         "a) Acceso a Ahrefs y/o Semrush (obligatorio",
@@ -3836,11 +3836,11 @@
   "sources": {
     "basedagents": {
       "candidate_count": 2,
-      "observed_at": "2026-12-25T23:13:28.273Z",
+      "observed_at": "2026-12-26T03:24:39.479Z",
       "status": "ok"
     },
     "x402_bazaar": {
-      "observed_at": "2026-12-25T23:13:27.166Z",
+      "observed_at": "2026-12-26T03:24:38.398Z",
       "our_resources_seen": null,
       "status": "unavailable"
     }
@@ -3852,5 +3852,5 @@
     "only_settlement_events_enter_verified_external_revenue": true,
     "platform_reported_escrow_is_not_independent_chain_verification": true
   },
-  "updated_at": "2026-12-25T23:13:29Z"
+  "updated_at": "2026-12-26T03:24:39Z"
 }
