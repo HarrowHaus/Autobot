@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:20:01Z",
+  "generated_at": "2026-12-28T22:56:15Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -319,9 +319,9 @@
       "tags": []
     },
     {
-      "key": "angel-numbers-deterministic-api",
-      "name": "Angel Numbers Deterministic API",
-      "slug": "angel-numbers-deterministic-api",
+      "key": "weather-x402-api",
+      "name": "Weather x402 API",
+      "slug": "weather-x402-api",
       "specialty": null,
       "endpoints": {},
       "protocols": [],
