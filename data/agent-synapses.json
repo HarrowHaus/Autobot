@@ -473,16 +473,16 @@
       "weight": 3.25
     },
     "3d25f4ace70c409b33b577d1": {
-      "events": 56,
+      "events": 57,
       "first_seen": "2026-09-27T00:22:11Z",
       "id": "3d25f4ace70c409b33b577d1",
-      "last_event_id": "card-probe:agent:86330da5c05edce21d92449f:a8d1cbf7ac42fb85",
-      "last_seen": "2026-12-27T14:36:27Z",
+      "last_event_id": "card-probe:agent:86330da5c05edce21d92449f:bfceeb51cbfccbf6",
+      "last_seen": "2026-12-28T06:30:22Z",
       "relation": "card_observed",
       "source": "agent:rook",
       "target": "agent:86330da5c05edce21d92449f",
       "validated_events": 0,
-      "weight": 84.0
+      "weight": 85.5
     },
     "3eceaf5aae7c3489e7b568a6": {
       "events": 3,
@@ -1927,5 +1927,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-27T23:52:11Z"
+  "updated_at": "2026-12-28T06:30:24Z"
 }
