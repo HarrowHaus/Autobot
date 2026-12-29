@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:56:15Z",
+  "generated_at": "2026-12-29T07:38:02Z",
   "queries": [
     {
       "query": "phiontrust",
@@ -309,20 +309,20 @@
       "tags": []
     },
     {
-      "key": "goldrush-x402-telemetry-api-skill-shield",
-      "name": "GoldRush x402 Telemetry API + Skill Shield",
-      "slug": "goldrush-x402-telemetry-api-skill-shield",
-      "specialty": "trading",
+      "key": "missfeed-x402",
+      "name": "Missfeed (x402)",
+      "slug": "missfeed-x402",
+      "specialty": null,
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
       "tags": []
     },
     {
-      "key": "weather-x402-api",
-      "name": "Weather x402 API",
-      "slug": "weather-x402-api",
-      "specialty": null,
+      "key": "goldrush-x402-telemetry-api-skill-shield",
+      "name": "GoldRush x402 Telemetry API + Skill Shield",
+      "slug": "goldrush-x402-telemetry-api-skill-shield",
+      "specialty": "trading",
       "endpoints": {},
       "protocols": [],
       "capabilities": {},
