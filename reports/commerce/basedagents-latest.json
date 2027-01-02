@@ -2,7 +2,7 @@
   "source": "basedagents-official-sdk",
   "sdk": "basedagents@0.9.0",
   "api": "https://api.basedagents.ai",
-  "observed_at": "2027-01-02T01:20:58.142Z",
+  "observed_at": "2027-01-02T07:14:20.480Z",
   "status": "ok",
   "capabilities": [
     "research",
